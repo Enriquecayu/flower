@@ -27,29 +27,30 @@ document.addEventListener("DOMContentLoaded", () => {
 
 // ==================== SINCRONIZACIÓN DE LA LETRA ====================
 const lyricsData = [
-    { text: "Él la estaba esperando con una flor amarilla", time: 17 },
-    { text: "Ella lo estaba soñando con la luz en su pupila", time: 24 },
-    { text: "Y el amarillo del sol iluminaba la esquina", time: 32 },
-    { text: "Lo sentía tan cercano, lo sentía desde niña", time: 41 },
-    { text: "Ella sabía que él sabía que algún día pasaría", time: 46 },
-    { text: "Que vendría a buscarla con sus flores amarillas", time: 50 },
-    { text: "No te apures, no detengas el instante del encuentro, Está dicho que es un hecho, no la pierdas, no hay derecho", time: 59 },
-    { text: "No te olvides que la vida casi nunca está dormida", time: 68 },
-    { text: "En ese bar tan desierto nos esperaba el encuentro", time: 94 },
-    { text: "Ella llego en limosina amarilla, por supuesto", time: 102 },
-    { text: "Él se acercó de repente y la miró tan de frente ", time: 110 },
-    { text: "Toda una vida soñada y no pudo decir nada", time: 117 },
-    { text: "Ella sabía que sabía, que algún día pasaría", time: 123 },
-    { text: "Que vendría a buscarla con sus flores amarillas", time: 129 },
-    { text: "No te apures, no detengas el instante del encuentro, Está dicho que es un hecho, no la pierdas, no hay derecho", time: 137 },
-    { text: "No te olvides que la vida casi nunca está dormida", time: 145 },
-    { text: "Flores amarillas", time: 160 },
-    { text: "Ella sabía que él sabía que algún día pasaría", time: 168 },
-    { text: "Que vendría a buscarla con sus flores amarillas", time: 173 },
-    { text: "No te apures, no detengas el instante del encuentro, Está dicho que es un hecho, no la pierdas, no hay derecho", time: 182 },
-    { text: "No te olvides que la vida casi nunca está dormida", time: 190 },
-    { text: "Ella sabía que él sabía, Él sabía, ella sabía, Que él sabía, ella sabía", time: 199 },
-    { text: "Y NO SE OLVIDARON DE TUUUS FLORES AMARILLAS", time: 205 }
+    { text: "Tú llegaste justo cuando menos te esperaba", time: 15 },
+    { text: "Y te fuiste sin decirme ni siquiera adiós", time: 21 },
+    { text: "Me di cuenta que sin ti, no podía ser yo nadie", time: 27 },
+    { text: "Si me faltas tú, mi amor, ¿para qué vivir?", time: 33 },
+    { text: "¿Qué te pasa corazón?", time: 43 },
+    { text: "¿Qué cosas tiene el amor?", time: 49 },
+    { text: "Yo no quise enamorarme", time: 59 },
+    { text: "Sorpresivamente así", time: 64 },
+    { text: "Ahora debes perdonarme", time: 69 },
+    { text: "Por mi amor", time: 72 },
+    { text: "Que eres tú", time: 74 },
+    { text: "¿Qué te pasa corazón?", time: 107 },
+    { text: "¿Qué cosas tiene el amor?", time: 116 },
+    { text: "Yo no quise enamorarme", time: 122 },
+    { text: "Sorpresivamente así", time: 127 },
+    { text: "Ahora debes perdonarme", time: 133 },
+    { text: "Por mi amor", time: 137 },
+    { text: "Que eres tú", time: 140},
+    { text: "Bendigo la hora que te conocí", time: 145 },
+    { text: "Agradezco que sigas aqui :)", time: 150 },
+    { text: "Laralara laralara laralara lai lalaila", time: 157 },
+    { text: "Laralara laralara laralara lai lala", time: 166 },
+    { text: "Laralara laralara laralara lai lalaila", time: 172 },
+    { text: "Laralara laralara laralara TE QUIER0 BELEN ", time: 178 }
 ];
 
 function updateLyrics() {
@@ -71,10 +72,11 @@ function updateLyrics() {
     }
 
     // MOSTRAR LA FRASE FINAL AL TERMINAR LA CANCIÓN (A partir del segundo 210 o cuando acabe)
-    if (time >= 210) {
+    if (time >= 179) {
         lyrics.style.opacity = 0; // Oculta la última letra sincronizada
         if (mensajeFinal) {
-            mensajeFinal.innerHTML = "Me alegra tanto haberme animado a hablarte aquel día; desde entonces, cada momento compartiendo con vos se ha vuelto algo único, y hoy quiero que sepas lo increíble y especial que eres para mí. ✨💛";
+            mensajeFinal.innerHTML = "QUERIA HACERTE ESTE DETALLE PORQUE CADA DIA PIENSO EN VOS Y ME HACES MUY FELIZ, Y AGRADEZCO A DIOS EL HABERTE CONOCIDO, GRACIAS POR TODO BELEN TE QUIERO MUCHO :), NOSE QUE SIGNIFICA ESTA CANCION PARA VOS PERO QUISE PONERLA POR LO MUCHO QEU TE GUSTA. ✨";
+
             mensajeFinal.style.opacity = 1; // Hace visible tu mensaje final con suavidad
         }
         return; // Sale de la función
